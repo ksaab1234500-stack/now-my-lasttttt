@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mobile Shop</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="phone1.jpg" alt="Samsung Galaxy" />
+      <h3>Samsung Galaxy</h3>
+      <p>$300</p>
+      <button onclick="addToCart('Samsung Galaxy', 300)">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="phone2.jpg" alt="iPhone" />
+      <h3>iPhone</h3>
+      <p>$600</p>
+      <button onclick="addToCart('iPhone', 600)">Buy Now</button>
+    </div>
+  </div>
+
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <p>Total: <span id="cartTotal">$0</span></p>
+      <div class="payment-method">
+        <label>
+          <input type="radio" name="payment" value="cash" checked> Cash on Delivery
+        </label>
+        <label>
+          <input type="radio" name="payment" value="card"> Pay by Card (No OTP)
+        </label>
+      </div>
+      <button onclick="placeOrder()">Place Order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
